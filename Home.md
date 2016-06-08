@@ -8,5 +8,5 @@ This place is used for hosting of slides etc. from the Bioinformatics Social Mee
 
 ## Previous Meetings
 
+* [June 2016](Notes Meeting 2016 June)
 * [May 2016](Notes Meeting 2016 May)
-* [March 2016](Notes Meeting 2016 March)
