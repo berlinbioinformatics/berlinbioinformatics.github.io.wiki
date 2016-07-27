@@ -4,9 +4,10 @@ This place is used for hosting of slides etc. from the Bioinformatics Social Mee
 
 ## Next Meeting
 
-* The next meeting will take place on May 31, 2016 at 18:00, location is TBD. Subscribe to the [mailing list](https://lists.fu-berlin.de/listinfo/compbio-social) for getting the announcement and reminder.
+* The next meeting will take place on September 27, 2016 at 18:00, location is TBD. Subscribe to the [mailing list](https://lists.fu-berlin.de/listinfo/compbio-social) for getting the announcement and reminder.
 
 ## Previous Meetings
 
+* [July 2016](Notes Meeting 2016 July)
 * [June 2016](Notes Meeting 2016 June)
 * [May 2016](Notes Meeting 2016 May)
