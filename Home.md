@@ -12,4 +12,4 @@ This place is used for hosting of slides etc. from the Bioinformatics Social Mee
 * [September 2016](Notes Meeting 2016 September)
 * [July 2016](Notes Meeting 2016 July)
 * [May 2016](Notes Meeting 2016 May)
-* [June 2016](Notes Meeting 2016 March)
+* [March 2016](Notes Meeting 2016 March)
