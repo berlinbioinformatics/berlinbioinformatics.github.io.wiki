@@ -2,7 +2,7 @@ The meeting will takes place November 29, 2016 at 18:00 at Maud-Menten Hall, IRI
 
 ## Presentations
 
-#### Optimal Contro
+#### Optimal Control
 
 * Sulav Duwal, FU Berlin
 * [Slides](https://github.com/berlinbioinformatics/berlinbioinformatics.github.io/blob/master/2016/11_Nov/Suwal_Bioinformatics_Meeting_2016.pdf)
