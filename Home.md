@@ -11,5 +11,5 @@ This place is used for hosting of slides etc. from the Bioinformatics Social Mee
 * [November 2016](Notes Meeting 2016 November)
 * [September 2016](Notes Meeting 2016 September)
 * [July 2016](Notes Meeting 2016 July)
-* [June 2016](Notes Meeting 2016 June)
 * [May 2016](Notes Meeting 2016 May)
+* [June 2016](Notes Meeting 2016 March)
